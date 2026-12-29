@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "active": true,
+  "name": "آزمایشگاه سلام",
+  "tagline": "پاتوبیولوژی و ژنتیک",
+  "welcome": "به آزمایشگاه سلام خوش آمدید؛ دقت، کیفیت و سلامت در اولویت ماست.",
+  "logo": "logo.png",
+  "wordmark": "wordmark.png",
+  "cover": "cover.jpg",
+  "colors": {
+    "primary": "#2B2F66",
+    "secondary": "#89B52A",
+    "background": "#F5F7F1"
+  },
+  "banners": [
+    {
+      "image": "b1.jpg",
+      "url": "https://salamlab.ir/",
+      "title": "معرفی"
+    },
+    {
+      "image": "b2.jpg",
+      "url": "http://2.186.115.34:8586/Login",
+      "title": "جوابدهی آنلاین"
+    },
+    {
+      "image": "b3.jpg",
+      "url": "http://2.186.115.34:8586/general/home-sampling",
+      "title": "نمونه‌گیری درب منزل"
+    }
+  ],
+  "links": [
+    {
+      "title": "جوابدهی آنلاین",
+      "url": "http://2.186.115.34:8586/Login",
+      "icon": "results",
+      "subtitle": "مشاهده نتیجه آزمایش",
+      "featured": "true"
+    },
+    {
+      "title": "نوبت‌دهی آنلاین",
+      "url": "http://2.186.115.34:8586/general/online-ticketing",
+      "icon": "calendar",
+      "subtitle": "رزرو زمان مراجعه",
+      "featured": "true"
+    },
+    {
+      "title": "نمونه‌گیری درب منزل",
+      "url": "http://2.186.115.34:8586/general/home-sampling",
+      "icon": "home",
+      "subtitle": "ثبت درخواست",
+      "featured": "true"
+    },
+    {
+      "title": "واتساپ",
+      "url": "https://wa.me/989036602198",
+      "icon": "whatsapp",
+      "subtitle": "09036602198",
+      "featured": "true"
+    },
+    {
+      "title": "ایتا",
+      "url": "https://eitaa.com/salamlab",
+      "icon": "eitaa",
+      "subtitle": "@salamlab",
+      "featured": ""
+    },
+    {
+      "title": "مسیریابی تا آزمایشگاه",
+      "url": "https://nshn.ir/46sbAzXX0CMtjP",
+      "icon": "map",
+      "subtitle": "نقشه نشان",
+      "featured": ""
+    },
+    {
+      "title": "وب‌سایت",
+      "url": "https://salamlab.ir/",
+      "icon": "web",
+      "subtitle": "salamlab.ir",
+      "featured": ""
+    }
+  ],
+  "services": [
+    {
+      "title": "خدمات کلینیکال",
+      "description": "از جمله بخش هورمون‌شناسی",
+      "image": "hormone.jpg"
+    },
+    {
+      "title": "خدمات ژنتیک",
+      "description": "بخش ژنتیک آزمایشگاه",
+      "image": "genetics.jpg"
+    },
+    {
+      "title": "خدمات پاتولوژی",
+      "description": "بررسی نمونه‌های آسیب‌شناسی"
+    }
+  ],
+  "announcements": [],
+  "about": {
+    "address": "تبریز، میدان پیشقدم، انتهای پل پیشقدم، پلی‌کلینیک سلامت، طبقه اول",
+    "phone": "0414139",
+    "hours": "روزهای عادی: ۶:۳۰ تا ۲۳\nپنجشنبه: ۶:۳۰ تا ۲۰\nروزهای تعطیل: ۷:۳۰ تا ۱۴",
+    "website": "https://salamlab.ir/"
+  }
+}
