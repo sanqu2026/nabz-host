@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "active": true,
   "name": "آزمایشگاه سلام",
   "tagline": "پاتوبیولوژی و ژنتیک",
@@ -27,7 +27,12 @@
       "image": "b3.jpg",
       "url": "http://2.186.115.34:8586/general/home-sampling",
       "title": "نمونه‌گیری درب منزل"
-    }
+    },
+    {
+  "image": "b4.jpg",
+  "url": "https://salamlab.ir/",
+  "title": "طرح چکاپ"
+}
   ],
   "links": [
     {
